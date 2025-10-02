@@ -1,0 +1,114 @@
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\obj\Debug\net8.0\DMS _Diamond_ Solution.csproj.AssemblyReference.cache
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\obj\Debug\net8.0\DMS _Diamond_ Solution.GeneratedMSBuildEditorConfig.editorconfig
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\obj\Debug\net8.0\DMS _Diamond_ Solution.AssemblyInfoInputs.cache
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\obj\Debug\net8.0\DMS _Diamond_ Solution.AssemblyInfo.cs
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\obj\Debug\net8.0\DMS _Diamond_ Solution.csproj.CoreCompileInputs.cache
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\obj\Debug\net8.0\DMS _Diamond_ Solution.MvcApplicationPartsAssemblyInfo.cache
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\obj\Debug\net8.0\DMS _Diamond_ Solution.RazorAssemblyInfo.cache
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\obj\Debug\net8.0\DMS _Diamond_ Solution.RazorAssemblyInfo.cs
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\appsettings.Development.json
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\appsettings.json
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\DMS _Diamond_ Solution.staticwebassets.runtime.json
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\DMS _Diamond_ Solution.staticwebassets.endpoints.json
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\DMS _Diamond_ Solution.exe
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\DMS _Diamond_ Solution.deps.json
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\DMS _Diamond_ Solution.runtimeconfig.json
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\DMS _Diamond_ Solution.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\DMS _Diamond_ Solution.pdb
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Azure.Core.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Azure.Identity.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\EntityFramework.SqlServer.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\EntityFramework.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Microsoft.Extensions.Configuration.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Json.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Physical.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Microsoft.Extensions.FileSystemGlobbing.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\System.ClientModel.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\System.CodeDom.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\System.Data.SqlClient.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\System.Drawing.Common.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\System.Formats.Asn1.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\System.IO.Pipelines.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\System.Memory.Data.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\System.Runtime.Caching.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\System.Security.Permissions.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\System.Text.Json.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\System.Windows.Extensions.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Data.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\DTO.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Model.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Repository.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Service.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Repository.pdb
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Service.pdb
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Data.pdb
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\DTO.pdb
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\bin\Debug\net8.0\Model.pdb
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\obj\Debug\net8.0\rjimswa.dswa.cache.json
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\obj\Debug\net8.0\scopedcss\bundle\DMS _Diamond_ Solution.styles.css
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\obj\Debug\net8.0\scopedcss\projectbundle\DMS _Diamond_ Solution.bundle.scp.css
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\obj\Debug\net8.0\staticwebassets.build.json
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\obj\Debug\net8.0\staticwebassets.development.json
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\obj\Debug\net8.0\DMS _Dia.0E26F1C1.Up2Date
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\obj\Debug\net8.0\DMS _Diamond_ Solution.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\obj\Debug\net8.0\refint\DMS _Diamond_ Solution.dll
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\obj\Debug\net8.0\DMS _Diamond_ Solution.pdb
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\obj\Debug\net8.0\DMS _Diamond_ Solution.genruntimeconfig.cache
+E:\DMS_Solution\DMS _Diamond_ Solution\DMS _Diamond_ Solution\obj\Debug\net8.0\ref\DMS _Diamond_ Solution.dll

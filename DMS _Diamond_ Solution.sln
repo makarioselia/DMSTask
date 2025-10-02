@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DMS _Diamond_ Solution", "DMS _Diamond_ Solution\DMS _Diamond_ Solution.csproj", "{BC8B62EE-3947-429C-996E-E886FBED9E05}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Model", "Model\Model.csproj", "{2B7AAF9C-DC47-44A3-95E1-15E0B745AB69}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Data", "Data\Data.csproj", "{A239CD42-4E49-4BF9-8D48-3CE23E09FBAD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Repository", "Repository\Repository.csproj", "{F7C7780A-28BA-4D69-87EE-BF11C5102A9A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DTO", "DTO\DTO.csproj", "{52EEF255-1F3F-4C48-A1C7-2AF4BFCD1C0F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Service", "Service\Service.csproj", "{0EE4428F-7DF0-41BB-8FEF-2C3E828C9CE4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BC8B62EE-3947-429C-996E-E886FBED9E05}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BC8B62EE-3947-429C-996E-E886FBED9E05}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BC8B62EE-3947-429C-996E-E886FBED9E05}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BC8B62EE-3947-429C-996E-E886FBED9E05}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2B7AAF9C-DC47-44A3-95E1-15E0B745AB69}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2B7AAF9C-DC47-44A3-95E1-15E0B745AB69}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2B7AAF9C-DC47-44A3-95E1-15E0B745AB69}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2B7AAF9C-DC47-44A3-95E1-15E0B745AB69}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A239CD42-4E49-4BF9-8D48-3CE23E09FBAD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A239CD42-4E49-4BF9-8D48-3CE23E09FBAD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A239CD42-4E49-4BF9-8D48-3CE23E09FBAD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A239CD42-4E49-4BF9-8D48-3CE23E09FBAD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F7C7780A-28BA-4D69-87EE-BF11C5102A9A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F7C7780A-28BA-4D69-87EE-BF11C5102A9A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F7C7780A-28BA-4D69-87EE-BF11C5102A9A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F7C7780A-28BA-4D69-87EE-BF11C5102A9A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{52EEF255-1F3F-4C48-A1C7-2AF4BFCD1C0F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52EEF255-1F3F-4C48-A1C7-2AF4BFCD1C0F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52EEF255-1F3F-4C48-A1C7-2AF4BFCD1C0F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52EEF255-1F3F-4C48-A1C7-2AF4BFCD1C0F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0EE4428F-7DF0-41BB-8FEF-2C3E828C9CE4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0EE4428F-7DF0-41BB-8FEF-2C3E828C9CE4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0EE4428F-7DF0-41BB-8FEF-2C3E828C9CE4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0EE4428F-7DF0-41BB-8FEF-2C3E828C9CE4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3BB2D279-951A-4313-9776-3B0A4B41CA65}
+	EndGlobalSection
+EndGlobal

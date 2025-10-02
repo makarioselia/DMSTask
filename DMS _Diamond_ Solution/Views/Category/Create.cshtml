@@ -1,0 +1,70 @@
+﻿@model DTO.CategoryWithPropertiesViewModel
+
+<h2>Create Category with Properties</h2>
+
+<form asp-action="Create" method="post">
+    <div class="form-group">
+        <label asp-for="Category.CategoryName">Category Name</label>
+        <input asp-for="Category.CategoryName" class="form-control" />
+        <span asp-validation-for="Category.CategoryName" class="text-danger"></span>
+    </div>
+
+    <hr />
+    <h4>Properties</h4>
+    <table class="table table-bordered" id="propertiesTable">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Type</th>
+                <th>Required</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @for (int i = 0; i < Model.Properties.Count; i++)
+            {
+                <tr>
+                    <td>
+                        <input asp-for="Properties[@i].Name" class="form-control" />
+                    </td>
+                    <td>
+                        <input asp-for="Properties[@i].Type" class="form-control" />
+                    </td>
+                    <td>
+                        <input asp-for="Properties[@i].IsRequired" type="checkbox" />
+                    </td>
+                    <td>
+                        <button type="button" class="btn btn-danger remove-property">X</button>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+    <button type="button" id="addProperty" class="btn btn-secondary">+ Add Property</button>
+    <br /><br />
+    <button type="submit" class="btn btn-success">Save</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>
+
+@section Scripts {
+    <script>
+        document.getElementById("addProperty").addEventListener("click", function () {
+            var table = document.getElementById("propertiesTable").getElementsByTagName("tbody")[0];
+            var rowCount = table.rows.length;
+            var row = table.insertRow();
+
+            row.innerHTML = `
+                <td><input name="Properties[${rowCount}].Name" class="form-control" /></td>
+                <td><input name="Properties[${rowCount}].Type" class="form-control" /></td>
+                <td><input name="Properties[${rowCount}].IsRequired" type="checkbox" /></td>
+                <td><button type="button" class="btn btn-danger remove-property">X</button></td>
+            `;
+        });
+
+        document.addEventListener("click", function (e) {
+            if (e.target && e.target.classList.contains("remove-property")) {
+                e.target.closest("tr").remove();
+            }
+        });
+    </script>
+}
